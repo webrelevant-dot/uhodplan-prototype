@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f6f4">
+  <title>УходПлан — мобильный прототип</title>
+  <meta name="description" content="Персональный помощник по уходу за пожилым близким">
+  <link rel="stylesheet" href="phone-demo.css?v=20261128-project-link">
+  <link rel="stylesheet" href="video-viewer.css?v=1">
+</head>
+<body>
+  <header class="demo-toolbar">
+    <div class="demo-brand">
+      <span class="brand-icon" aria-hidden="true"><span></span></span>
+      <div><strong>УходПлан</strong><p>Помощник по уходу за близким</p></div>
+    </div>
+    <span class="demo-badge"><span></span> Интерактивный прототип</span>
+    <a class="project-link" href="project.html">О проекте и бюджете <span aria-hidden="true">↗</span></a>
+    <div class="size-controls" aria-label="Размер макета телефона">
+      <span class="controls-label">Масштаб</span>
+      <button id="smaller" aria-label="Уменьшить телефон">−</button>
+      <output id="size-label" aria-live="polite">В окно</output>
+      <button id="larger" aria-label="Увеличить телефон">+</button>
+      <button id="fit" class="fit-button">По размеру окна</button>
+    </div>
+  </header>
+  <main class="demo-stage">
+    <section class="device-pane" aria-label="Интерактивная мобильная версия">
+      <div class="pane-title"><span>УходПлан</span><strong>Приложение в действии</strong></div>
+    <div class="phone-space" id="phone-space">
+      <div class="phone" id="phone">
+        <span class="hardware silent" aria-hidden="true"></span><span class="hardware volume-up" aria-hidden="true"></span><span class="hardware volume-down" aria-hidden="true"></span><span class="hardware power" aria-hidden="true"></span>
+        <div class="phone-screen">
+          <div class="status-bar" aria-hidden="true"><strong>9:41</strong><span class="island"><i></i></span><div class="status-icons"><svg viewBox="0 0 42 14"><path d="M1 11v2h3v-2ZM6 8v5h3V8ZM11 5v8h3V5ZM16 2v11h3V2Z"/><path d="M24 5q7-7 14 0M27 8q4-4 8 0" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="31" cy="11" r="1.5"/></svg><span class="battery"><i></i></span></div></div>
+          <iframe id="care-app" src="app.html?device=phone" title="Мобильное приложение УходПлан" allowfullscreen></iframe>
+          <div class="home-area" aria-hidden="true"><span></span></div>
+        </div>
+      </div>
+    </div>
+    </section>
+    <section class="content-pane" aria-label="Увеличенное содержание приложения">
+      <div class="content-heading"><div><span>ПЕРСОНАЛЬНЫЙ ПОМОЩНИК</span><h1>Забота. Каждый день.</h1><p>Выберите раздел и посмотрите, как это работает.</p></div><span class="live-label"><i></i> Синхронизировано</span></div>
+      <div class="content-frame"><iframe id="content-app" src="app.html?view=presentation" title="Увеличенное содержание приложения" allowfullscreen></iframe></div>
+    </section>
+  </main>
+  <script src="video-viewer.js?v=1"></script>
+  <script src="phone-demo.js?v=20261128-synced-scroll" defer></script>
+</body>
+</html>
