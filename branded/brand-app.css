@@ -1,0 +1,18 @@
+/* Локальная фирменная тема: коралл и тёплое золото при белой рабочей области. */
+:root{--green:#d95438;--lime:#fff0df;--bg:#fff;--ink:#3d3734;--muted:#837871;--line:#f0e6df;--warm:#fff6ec}
+body{font-family:Roboto,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}
+h1,h2,h3{letter-spacing:-.025em}
+.brand{display:flex;align-items:center;min-width:0}.brand-logo{display:block;width:180px;max-width:100%;height:auto}.brand-sub{font-size:12px;color:#927d72}
+.topbar{border-color:#f5e8df}.user select,input,select,textarea{border-color:#f0e2da;background:#fffcfa;color:#51443d}.user select:focus,input:focus,select:focus,textarea:focus{border-color:#e9a38d;outline-color:#f7cbbc}
+.pagehead .eyebrow,.eyebrow{color:#a77f70}.home-date{border-color:#f4d8c9;background:#fff5ef;color:#a94f37}.home-date svg{color:#d95c3e}
+.card{border-color:#f1e7e1;box-shadow:0 6px 24px rgba(106,65,47,.04)}
+.hero{background:linear-gradient(135deg,#fff3e8,#fffaf6 70%);border-color:#f6e2d6;box-shadow:0 8px 30px rgba(144,84,60,.07)}
+.hero h2{color:#4c3931}.hero p{color:#8a766b}.hero .badge,.badge{background:#fde9d9;color:#ad5536}
+.brand-hero-photo{width:138px;height:165px;border-radius:75px 75px 24px 24px;background:url('../assets/lessons/talk.jpg') center/cover no-repeat;box-shadow:0 7px 22px rgba(119,71,50,.15)}
+.btn{background:#e45c3f;color:#fff}.btn:hover{background:#c94d32}.btn.secondary{background:#fff9f5;color:#ac5039;border-color:#f1ded4}.btn.secondary:hover{background:#fff0e8}
+.link{color:#bd573c}.link:hover{background:#fff2eb}.tab{background:#fffaf7;border-color:#f1e3db}.tab.active,.datebtn.active{background:#d95438;border-color:#d95438}.timeline-summary,.hint{background:#fff5eb;color:#8a5f4e}.progress{background:#f5e9df}.progress i{background:#dca76a}.check{border-color:#e8d7cc}.check.done{background:#d95438;border-color:#d95438}.task .link{background:#fff8f3;border-color:#f5e5dc}.task time{color:#a17d6c}
+.lesson{box-shadow:0 6px 24px rgba(96,62,48,.05)}.lesson:hover{box-shadow:0 14px 32px rgba(96,62,48,.11)}.lessoncta,.play{color:#be573e}.datebtn{border-color:#f2e4dc}.choice:has(input:checked){background:#fff4ee;border-color:#de917a;box-shadow:inset 0 0 0 1px #de917a}.more-item{background:#fff8f3}
+.bottomnav{border-color:#f3e8e1;background:rgba(255,255,255,.93)}.bottomnav button{color:#9c8b80}.bottomnav .active{background:#fff0e7;color:#c44f36}
+.avatar{background:#fce8d8;color:#b0543b}.lesson-step{background:#fff8f3}.lesson-step-number{background:#fbe9dc;color:#b0543b}.lesson-detail-label{color:#b4664e}
+dialog{border-color:#f3e5dd;box-shadow:0 24px 72px rgba(86,49,35,.18)}dialog::backdrop{background:rgba(62,38,29,.30)}
+@media(max-width:760px){.brand-logo{width:142px}.brand-sub{display:none}.topbar{gap:8px}.hero .brand-hero-photo{width:64px;height:90px;border-radius:36px 36px 15px 15px}.hero{grid-template-columns:minmax(0,1fr) 64px}}

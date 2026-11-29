@@ -1,0 +1,5 @@
+import {initial} from './domain.js?v=20261006';
+const KEY='relevant-care-teplye-v1';
+export class LocalRepository {load(){try{const state=JSON.parse(localStorage.getItem(KEY));if(!state)return structuredClone(initial);if(!state.demoContentVersion){for(const id of ['comfort','talk']){if(!state.content.some(c=>c.id===id))state.content.push(structuredClone(initial.content.find(c=>c.id===id)));}state.demoContentVersion=1;this.save(state);}return state}catch{return structuredClone(initial)}} save(state){localStorage.setItem(KEY,JSON.stringify(state))} reset(){localStorage.removeItem(KEY)}}
+export class ApiRepository {constructor(baseUrl,token){this.baseUrl=baseUrl;this.token=token} async request(path,options={}){const res=await fetch(this.baseUrl+path,{...options,headers:{'Content-Type':'application/json',Authorization:`Bearer ${this.token}`,...options.headers}});if(!res.ok)throw new Error(`API ${res.status}`);return res.json()} load(){return this.request('/v1/workspace')} save(state){return this.request('/v1/workspace',{method:'PUT',body:JSON.stringify(state)})}}
+export const repository=new LocalRepository();

@@ -1,0 +1,134 @@
+/* The phone viewport stays mobile regardless of the demonstration scale. */
+@media(max-width:760px){
+.brand-sub{display:none}.topbar{padding-top:12px;gap:12px}.brand-name{font-size:24px}.brand-mark{width:36px;height:36px;font-size:26px}.brand{gap:10px}
+.bottomnav{padding:5px 8px 4px;background:#f5f6f0fa;border-top:1px solid #e0e6d9}.nav-inner{border:0;box-shadow:none;background:transparent;padding:2px;border-radius:0}.bottomnav button{min-height:59px;font-size:11px;border-radius:14px}.main{padding-bottom:100px}.hero{min-height:0;gap:12px;grid-template-columns:1fr 64px;padding:20px}.hero h2{font-size:23px;line-height:1.25}.hero p{font-size:14px}.hero .plant{width:64px;height:87px;font-size:49px}.hero .plant:after{width:38px;height:38px;line-height:38px;font-size:25px}
+}
+@media(min-width:390px) and (max-width:760px){
+.video-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.video-grid .lesson-art{height:137px}.video-grid .lesson-art svg{width:140px;height:120px}.video-grid .play{width:35px;height:35px;font-size:13px;left:12px;bottom:12px}.video-grid .duration{font-size:10px;right:10px;bottom:14px;padding:4px 6px}.video-grid .lessonbody{padding:17px 15px}.video-grid .lessonbody h3{font-size:18px;line-height:1.4;min-height:76px}.video-grid .eyebrow{font-size:10px;letter-spacing:.6px}.video-grid .lessoncta{font-size:12px;gap:6px}
+}
+
+/* White app surfaces, with restrained green accents for actions and status. */
+:root{--bg:#fff;--line:#e4eae6;--ink:#24352e;--muted:#68776f}
+body,.layout{background:#fff}
+.card{background:#fff;border-color:var(--line)}
+.hero{background:#fff;border:1px solid var(--line)}
+.hero .badge{background:#f0f6ef}
+.authstory{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.authstory .brand-mark{background:var(--green);color:var(--lime)}
+.authstory .brand-sub{color:var(--muted)}
+.user select{background:#fff;border:1px solid var(--line)}
+.bottomnav{background:#fffffffa;border-top:1px solid var(--line)}
+.nav-inner{background:transparent;box-shadow:none}
+.bottomnav .active{background:#eef5ee}
+.more-item{background:#f6f8f6}
+@media(max-width:760px){
+.user select{background:#fff;border:1px solid var(--line)}
+.bottomnav{background:#fffffffa;border-top:1px solid var(--line)}
+}
+
+/* A quieter, more considered mobile interface for the presentation. */
+:root{
+  --green:#245746;
+  --lime:#dcefd0;
+  --bg:#fff;
+  --ink:#192923;
+  --muted:#6c7a73;
+  --line:#e7ece9;
+  --radius:24px;
+}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+h1,h2,h3,.brand-name{letter-spacing:-.035em}
+h1,h2{line-height:1.14}
+.topbar{border-color:#edf0ee}
+.brand-mark{border-radius:13px;background:linear-gradient(145deg,#376d59,#214c3e);color:#e9f6dc}
+.brand-name{font-weight:750}
+.user select,input,select,textarea{
+  border-color:#e6ebe8;
+  background:#f8faf9;
+  box-shadow:inset 0 0 0 1px #ffffffb3;
+}
+.user select:focus,input:focus,select:focus,textarea:focus{border-color:#8aae9b;outline:2px solid #b4d1c1}
+.pagehead .eyebrow,.eyebrow{color:#7a8981;letter-spacing:.1em;font-weight:750}
+/* The current date is a useful anchor, not just an eyebrow label. */
+.home-date{display:inline-flex;align-items:center;gap:9px;max-width:100%;padding:9px 13px;border:1px solid #cfe2d4;border-radius:13px;background:#edf6ef;color:#285d47;font-size:14px;font-weight:700;letter-spacing:0;line-height:1.25;text-transform:none}
+.home-date svg{width:19px;height:19px;flex:none;color:#39755b}
+.home-date time{display:inline-block}
+.home-date time::first-letter{text-transform:uppercase}
+.card{border-color:#e9eeeb;border-radius:24px;box-shadow:0 6px 24px rgba(27,59,44,.035)}
+.hero{
+  background:linear-gradient(145deg,#f6faf7 0%,#fff 75%);
+  border-color:#e9f0eb;
+  box-shadow:0 8px 28px rgba(35,78,56,.05);
+}
+.hero h2{font-weight:750;letter-spacing:-.04em}
+.hero p{color:#667970;line-height:1.6}
+.hero .badge,.badge{background:#eef5ef;color:#54715b;border-radius:10px}
+.plant{background:#e2efdf;color:#315f4c}
+.plant:after{box-shadow:0 3px 12px rgba(30,66,46,.08)}
+.btn,.tab,.check,.datebtn,.more-item,.bottomnav button{transition:background-color .2s ease,border-color .2s ease,box-shadow .2s ease,transform .2s ease}
+.btn{border-radius:15px;letter-spacing:-.01em}
+.btn:hover{filter:none;background:#1c493a}
+.btn.secondary{background:#f8faf9;border-color:#e7ede9}
+.btn.secondary:hover{background:#eef5f0}
+.link{border-radius:12px}
+.link:hover{background:#f1f7f2}
+.tabs{gap:8px}
+.tab{border-color:#e8eeea;border-radius:14px;background:#f8faf9}
+.tab.active{background:var(--green);border-color:var(--green)}
+.timeline-summary,.hint{background:#f1f6f1;color:#496a55}
+.progress{background:#e5eee6}
+.progress i{background:#608f72}
+.check{border-color:#d6e1d8;border-radius:15px;box-shadow:0 2px 8px rgba(30,64,45,.04)}
+.lesson{box-shadow:0 6px 24px rgba(27,59,44,.045)}
+.lesson:hover{box-shadow:0 14px 32px rgba(27,59,44,.09)}
+.lesson-art{background:#e8f0e6}
+.lesson-art.peach{background:#f4eae2}
+.lesson-art.lilac{background:#eeedf5}
+.lesson-art.blue{background:#e8f1f2}
+.play{box-shadow:0 4px 15px rgba(28,58,42,.08)}
+.datebtn{border-color:#e8eeea;background:#fafcfb}
+.datebtn.active{background:var(--green);border-color:var(--green)}
+.choice{border-color:#e6ede8}
+.choice:has(input:checked){background:#f0f7f1;border-color:#90b49c;box-shadow:inset 0 0 0 1px #90b49c}
+.more-item{background:#f5f8f6}
+.bottomnav{background:rgba(255,255,255,.88);border-color:#edf0ee;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+.bottomnav button{color:#829087}
+.bottomnav .active{background:#edf5ef;color:#285a45}
+dialog{border-color:#edf0ee;box-shadow:0 24px 72px rgba(18,42,30,.18)}
+dialog::backdrop{background:rgba(17,34,25,.32);backdrop-filter:blur(7px)}
+@media(max-width:760px){
+  .main{padding-left:18px;padding-right:18px}
+  .card{border-radius:22px}
+  .hero{border-radius:24px}
+  .hero h2{line-height:1.15}
+  .bottomnav{background:rgba(255,255,255,.9)}
+  .bottomnav button{border-radius:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  .btn,.tab,.check,.datebtn,.more-item,.bottomnav button,.lesson,.profilecard{transition:none}
+  .lesson:hover,.profilecard:hover{transform:none}
+}
+
+/* Lesson previews and proposed lesson structure */
+.lesson-art.has-photo img{width:100%;height:100%;display:block;object-fit:cover}
+.lesson-art.has-photo .duration{box-shadow:0 2px 12px #162b2120}
+.lesson-detail-label{display:block;color:#688272;font-size:12px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;margin:5px 55px 12px 0}
+.lesson-detail h2{font-size:26px;line-height:1.18;letter-spacing:-.035em;margin:0 45px 12px 0}
+.lesson-detail-intro{color:#5c6e63;font-size:15px;line-height:1.55;margin:0 0 18px}
+.lesson-detail .lesson-art{height:190px;border-radius:18px}
+.lesson-detail .lesson-art svg{height:150px}
+.lesson-detail .duration{display:none}
+.lesson-player{overflow:hidden;aspect-ratio:16/9;border-radius:18px;background:#1c2c23;box-shadow:0 8px 24px #18392d18}
+.lesson-player video{display:block;width:100%;height:100%;object-fit:contain}
+.lesson-video-note{font-size:12px;color:#69786f;margin:9px 0 22px}
+.lesson-detail h3{font-size:19px;margin:22px 0 12px}
+.lesson-steps{display:grid;gap:8px}
+.lesson-step{display:flex;gap:12px;padding:13px 14px;border-radius:16px;background:#f5f8f5}
+.lesson-step-number{display:grid;place-items:center;background:#e5eee8;color:#285541;min-width:29px;height:29px;border-radius:50%;font-size:13px;font-weight:750}
+.lesson-step strong{display:block;font-size:15px;line-height:1.35}
+.lesson-step p{font-size:14px;color:#5d6d63;line-height:1.5;margin:4px 0 0}
+.lesson-review-note{font-size:12px;line-height:1.5;color:#718077;margin:18px 0 0}

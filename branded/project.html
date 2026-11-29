@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <title>О проекте и бюджете — УходПлан</title>
+  <meta name="description" content="Идея проекта, ориентиры пилота и предварительные маркетинговые бюджеты УходПлан">
+  <link rel="stylesheet" href="project.css?v=1">
+  <link rel="stylesheet" href="brand-project.css">
+<style>
+.scope-intro{margin:0 0 22px;max-width:760px;color:var(--muted);line-height:1.6}
+.scope-grid,.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 28px}
+.scope-card,.resource-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:23px;min-width:0}
+.scope-card small,.resource-card small{display:block;color:var(--green);font-weight:700;font-size:12px;letter-spacing:.04em}
+.scope-card h3,.resource-card h3{font-size:19px;line-height:1.25;margin:13px 0 9px;color:var(--ink)}
+.scope-card p,.resource-card p{font-size:14px;line-height:1.6;color:var(--muted);margin:0}
+.scope-card p+p{margin-top:9px}.scope-note{margin:0 0 30px;padding:17px 20px;border-radius:16px;background:var(--paper);color:var(--muted);font-size:14px;line-height:1.6}
+.scope-note strong{color:var(--ink)}.estimate-warning{margin:20px 0;color:var(--muted);font-size:14px;line-height:1.65}
+.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.resource-card{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.resource-card h3{margin:8px 0 0}.resource-card a{display:inline-block;margin-top:12px;color:var(--green);font-size:14px;font-weight:700;text-decoration:none}.resource-card a:hover{text-decoration:underline}
+.resource-info{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+@media(max-width:760px){.scope-grid,.resource-grid{grid-template-columns:1fr}.scope-card,.resource-card{padding:19px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="Тёплые беседы — вернуться к прототипу"><img src="brand-logo.svg" alt="Тёплые беседы"><span><small>Материалы проекта</small></span></a>
+  <a class="back" href="./">← <span>К прототипу</span></a>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow"><span></span> МАТЕРИАЛЫ ДЛЯ ОБСУЖДЕНИЯ</span>
+      <h1>Забота.<br><em>С понятным планом.</em></h1>
+      <p>УходПлан — персональный помощник для тех, кто заботится о пожилом близком. Здесь собраны доступные ориентиры проекта и предварительные суммы для обсуждения с клиентом.</p>
+      <div class="hero-links"><a class="primary" href="#development">Посмотреть бюджет <span>↘</span></a><a class="secondary" href="#materials">Документы <span>↘</span></a><a class="secondary" href="./">Открыть прототип <span>↗</span></a></div>
+    </div>
+    <div class="hero-card" aria-label="Основной сценарий приложения">
+      <span class="card-label">КАК ЭТО РАБОТАЕТ</span>
+      <h2>От анкеты —<br>к плану заботы</h2>
+      <ol class="journey"><li><span>01</span><div><strong>Близкий и анкета</strong><small>Информация о человеке и особенностях ухода</small></div></li><li><span>02</span><div><strong>Проверка экспертом</strong><small>Уточнение и согласование профиля</small></div></li><li><span>03</span><div><strong>План и рекомендации</strong><small>Материалы и задачи на каждый день</small></div></li></ol>
+    </div>
+  </section>
+  <section class="notice" aria-label="Статус данных"><span class="notice-icon">i</span><p><strong>Восстановленная часть материалов.</strong> Здесь приведены данные из доступного контекста проекта. Часть раннего исследования пока не восстановлена. Смета разработки и отдельные периоды затрат на продвижение требуют уточнения перед использованием в предложении.</p></section>
+  <section class="section" id="project">
+    <div class="section-heading"><div><span class="eyebrow">01 / ПРОЕКТ</span><h2>Что показываем сейчас</h2></div><p>Интерактивный мобильный веб-прототип для демонстрации будущего сервиса.</p></div>
+    <div class="feature-grid">
+      <article class="feature"><span class="feature-number">01</span><h3>Персональный план</h3><p>Профиль близкого, анкета, рекомендации и повседневные задачи по уходу.</p></article>
+      <article class="feature"><span class="feature-number">02</span><h3>Знания и поддержка</h3><p>Видеоуроки и инструкции, питание, документы, товары и сервисы.</p></article>
+      <article class="feature"><span class="feature-number">03</span><h3>Демонстрационная версия</h3><p>Авторизация и экспертная проверка имитируются; данные сохраняются в текущем браузере. Реальные персональные данные вводить не нужно.</p></article>
+    </div>
+  </section>
+  <section class="section development-section" id="development">
+    <div class="section-heading"><div><span class="eyebrow">02 / РАЗРАБОТКА</span><h2>Предварительная смета MVP</h2></div><p>Данные листа «MVP» из рабочей таблицы. В листе указана дата 18 октября 2025 года — актуальность расчёта необходимо уточнить.</p></div>
+    <h3>Что предстоит разработать</h3>
+    <p class="scope-intro">По техническому заданию MVP состоит из пользовательского сервиса, серверной части и отдельного веб-кабинета для команды.</p>
+    <div class="scope-grid">
+      <article class="scope-card"><small>01 / ДЛЯ БЛИЗКИХ</small><h3>Веб-приложение</h3><p>Адаптивная версия для смартфонов и компьютеров: аккаунт, анкета и профиль подопечного, персональный план ухода, меню, обучающие материалы и каталог.</p></article>
+      <article class="scope-card"><small>02 / ОСНОВА СЕРВИСА</small><h3>Серверная часть</h3><p>Backend и API, база данных, закрытое файловое хранилище, управление доступом и работа правил персонализации.</p></article>
+      <article class="scope-card"><small>03 / ДЛЯ КОМАНДЫ</small><h3>Веб-кабинет управления</h3><p>Работа с аккаунтами и профилями, проверка анкет и рекомендаций, управление правилами, материалами, меню и каталогом.</p><p>Продуктовая аналитика: регистрации и активации, активные пользователи, профили и действия в сервисе. Определения показателей и источники данных предстоит согласовать.</p></article>
+    </div>
+    <p class="scope-note"><strong>Очередность:</strong> сначала адаптивная веб-версия и пилот; приложение для iOS и Android рассматривается следующим этапом после проверки MVP. Учёт установок понадобится уточнить отдельно для соответствующей платформы.</p>
+    <div class="estimate-summary"><div><small>ИТОГ ПО ЛИСТУ «MVP»</small><strong>1 389 080 ₽</strong><span>включая менеджмент</span></div><div><small>СРОК ПО ЛИСТУ</small><strong>80 <em>рабочих дней</em></strong><span>предварительный ориентир</span></div></div>
+    <div class="budget-card development-card">
+      <div class="budget-header"><span>ЭТАП</span><span>РАБОТЫ / МЕНЕДЖМЕНТ</span></div>
+      <div class="budget-row"><div><strong>Проектирование</strong></div><div class="amount">416 000 ₽ <small>менеджмент · 41 600 ₽</small></div></div>
+      <div class="budget-row"><div><strong>Дизайн</strong></div><div class="amount">396 800 ₽ <small>менеджмент · 39 680 ₽</small></div></div>
+      <div class="budget-row"><div><strong>Разработка</strong></div><div class="amount">384 000 ₽ <small>менеджмент · 38 400 ₽</small></div></div>
+      <div class="budget-row"><div><strong>Тестирование</strong></div><div class="amount">66 000 ₽ <small>менеджмент · 6 600 ₽</small></div></div>
+      <div class="budget-foot">Наполнение MVP предусмотрено со стороны заказчика. В другом листе «Смета — предложение» от 22 октября 2026 года указан предварительный лимит 1 386 200 ₽, но итог и срок содержат ошибки формул; этот расчёт требует проверки и не является окончательным.</div>
+    </div>
+    <p class="estimate-warning"><strong>Важно:</strong> это исходная предварительная смета. Нужно отдельно проверить, учтены ли в ней веб-приложение, серверная часть, веб-кабинет и аналитика; их состав, стоимость и сроки требуют согласования.</p>
+  </section>
+  <section class="section" id="materials">
+    <div class="section-heading"><div><span class="eyebrow">МАТЕРИАЛЫ ПРОЕКТА</span><h2>Документы в одном месте</h2></div><p>Техническое задание, схема работы сервиса и исходные расчёты для команды.</p></div>
+    <div class="resource-grid">
+      <article class="resource-card"><small>ТРЕБОВАНИЯ</small><h3>Техническое задание MVP</h3><p>Состав пользовательской версии, серверной части, веб-кабинета и аналитики.</p><a href="https://docs.google.com/document/d/1xTzue9R1IYv-5iOrKL-m-vufwOPnSL1X/edit" target="_blank" rel="noopener noreferrer">Открыть ТЗ ↗</a></article>
+      <article class="resource-card"><small>СХЕМА ПРОЕКТА</small><h3>Пользовательский и административный контуры</h3><p>Сценарии приложения, управление данными, материалами и правилами.</p><a href="../materials/care-scheme.png" target="_blank" rel="noopener noreferrer">Открыть схему ↗</a></article>
+      <article class="resource-card"><small>РАСЧЁТЫ</small><h3>Рабочая смета</h3><p>Исходные листы расчёта разработки и сроков.</p><a href="https://docs.google.com/spreadsheets/d/1XfLfigTPiWcZaukdAahySMnehWG2zGiPCi6lGtFz26Y/edit" target="_blank" rel="noopener noreferrer">Открыть смету ↗</a></article>
+      <article class="resource-card"><small>КОНТЕКСТ</small><h3>Договорённости по проекту</h3><p>Материалы обсуждения и договорённости команды.</p><a href="https://docs.google.com/document/d/1of_F3oGfztSZG7BEy-u_GVV8mhmGurDar1rWLevCzEY/edit" target="_blank" rel="noopener noreferrer">Открыть документ ↗</a></article>
+      <article class="resource-card"><small>ПРЕЗЕНТАЦИЯ</small><h3>Презентация Relevant Care</h3><p>Дополнительная презентация проекта по ссылке команды.</p><a href="https://kp.relevant.ru/presentations/relevant-care" target="_blank" rel="noopener noreferrer">Открыть презентацию ↗</a></article>
+      <article class="resource-card"><small>БРЕНДИРОВАННЫЙ ПРОТОТИП</small><h3>Вариант «Тёплые беседы»</h3><p>Интерактивная версия приложения в фирменном стиле.</p><a href="./" target="_blank" rel="noopener noreferrer">Открыть прототип ↗</a></article>
+    </div>
+    <p class="resource-info">Для просмотра документов Google может потребоваться доступ от их владельца. Схема открывается отдельно в полном размере.</p>
+  </section>
+  <section class="section budget-section" id="budget">
+    <div class="section-heading"><div><span class="eyebrow">03 / ПРОДВИЖЕНИЕ</span><h2>Предварительные ориентиры</h2></div><p>Маркетинговые суммы из доступной части обсуждения. Это не смета разработки.</p></div>
+    <div class="budget-card">
+      <div class="budget-header"><span>КАНАЛ</span><span>ОРИЕНТИР</span></div>
+      <div class="budget-row"><div><strong>Яндекс Директ</strong><small>Рекламное продвижение</small></div><div class="amount">500 000 ₽ <small>за квартал</small></div></div>
+      <div class="budget-row"><div><strong>Avito Ads</strong><small>Рекламное продвижение</small></div><div class="amount">150 000 ₽ <small>за квартал</small></div></div>
+      <div class="budget-row"><div><strong>SEO и статьи</strong><small>Период не уточнён</small></div><div class="amount">100 000 ₽</div></div>
+      <div class="budget-row"><div><strong>Видео: YouTube, RUTUBE, VK</strong><small>Период не уточнён</small></div><div class="amount">от 50 000 ₽</div></div>
+      <div class="budget-row"><div><strong>Ссылочное продвижение</strong><small>Период не уточнён</small></div><div class="amount">50 000 ₽</div></div>
+      <div class="budget-row last"><div><strong>PR и СМИ</strong><small>Рассматриваются отдельно</small></div><div class="amount">до 500 000 ₽ <small>за квартал</small></div></div>
+      <div class="budget-foot">Работа команды, аналитика, стратегия и управление — отдельно по T&amp;M, то есть по фактическому времени и работам. Итог по всем строкам не рассчитан: для части расходов не указан период.</div>
+    </div>
+  </section>
+  <section class="section pilot-section">
+    <div class="section-heading"><div><span class="eyebrow">04 / ПИЛОТ</span><h2>Ориентиры первого этапа</h2></div><p>Показатели, упомянутые в доступных материалах. Их определения ещё нужно согласовать.</p></div>
+    <div class="pilot-grid"><article><strong>100</strong><span>активированных аккаунтов</span></article><article><strong>15</strong><span>регулярных пользователей</span></article><article class="pilot-next"><small>СЛЕДУЮЩИЙ ЭТАП</small><p>Сервис взаимодействия с сиделками отнесён к будущему этапу.</p></article></div>
+  </section>
+  <section class="closing"><div><span class="eyebrow">ПРОДОЛЖИМ ОБСУЖДЕНИЕ</span><h2>Посмотрите, как это работает.</h2><p>Откройте интерактивный прототип и пройдите ключевые сценарии вместе с клиентом.</p></div><a class="primary" href="./">Перейти к прототипу <span>↗</span></a></section>
+</main>
+<footer><span>УходПлан · Материалы проекта</span><a href="./">Вернуться к прототипу ↑</a></footer>
+</body>
+</html>
